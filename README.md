@@ -12,6 +12,7 @@
 | 5 | TypeBot: чат-бот, переменные, условия и интеграции | [`lab5/docs/report.md`](lab5/docs/report.md) |
 | 6 | Kodular: «Приветствие» и ачивка «Камера» | [`lab6/docs/report.md`](lab6/docs/report.md) |
 | 7 | Notion: базы данных, связи, представления и календарь | [`lab7/docs/report.md`](lab7/docs/report.md) |
+| 8 | Xano: backend, CRUD API, Swagger и отправка email | [`lab8/docs/report.md`](lab8/docs/report.md) |
 
 ## Lab 3 — HabitFlow
 
@@ -99,3 +100,15 @@ powershell -ExecutionPolicy Bypass -File .\scripts\start-n8n.ps1 -Port 5679
 - отчёт: [`lab7/docs/report.md`](lab7/docs/report.md)
 - скриншоты: [`lab7/screenshots/`](lab7/screenshots/)
 - экспорт: [`lab7/exports/`](lab7/exports/)
+
+## Лабораторная работа №8 — Xano
+
+Backend мастерской **Kunda** для учёта заявок на ремонт велосипедов: workspace
+`lab8-kunda-api`, четыре таблицы (`kunda_clients`, `kunda_bikes`,
+`kunda_mechanics`, `kunda_repair_orders`), reference-связи, 7 REST-эндпоинтов,
+пагинация/фильтрация/сортировка и отправка email через встроенный сервис Xano.
+
+- отчёт: [`lab8/docs/report.md`](lab8/docs/report.md)
+- Swagger: <https://x8ki-letl-twmt.n7.xano.io/api:workspace:qQoO0FeL>
+- экспорт: [`lab8/exports/lab8-kunda.zip`](lab8/exports/lab8-kunda.zip)
+- скриншоты: [`lab8/screenshots/`](lab8/screenshots/)
