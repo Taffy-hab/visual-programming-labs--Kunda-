@@ -11,6 +11,7 @@
 | 4 | Автоматизация бизнес-процессов в n8n: базовые узлы и Redis | [`lab4/docs/report.md`](lab4/docs/report.md) |
 | 5 | TypeBot: чат-бот, переменные, условия и интеграции | [`lab5/docs/report.md`](lab5/docs/report.md) |
 | 6 | Kodular: «Приветствие» и ачивка «Камера» | [`lab6/docs/report.md`](lab6/docs/report.md) |
+| 7 | Notion: базы данных, связи, представления и календарь | [`lab7/docs/report.md`](lab7/docs/report.md) |
 
 ## Lab 3 — HabitFlow
 
@@ -88,3 +89,13 @@ powershell -ExecutionPolicy Bypass -File .\scripts\start-n8n.ps1 -Port 5679
 - отчёт: [`lab6/docs/report.md`](lab6/docs/report.md)
 - экспорт: [`lab6/exports/lab6-kunda.aia`](lab6/exports/lab6-kunda.aia)
 - скриншоты: [`lab6/screenshots/`](lab6/screenshots/)
+
+## Лабораторная работа №7 — Notion
+
+Рабочее пространство **kunda's Speedrun Tracker** в Notion: трекер спидранов с базами
+**Runs**, **Games** и **Runners**, связями `Relation`, представлениями (таблица/календарь),
+кнопкой и подключением к Notion Calendar.
+
+- отчёт: [`lab7/docs/report.md`](lab7/docs/report.md)
+- скриншоты: [`lab7/screenshots/`](lab7/screenshots/)
+- экспорт: [`lab7/exports/`](lab7/exports/)
