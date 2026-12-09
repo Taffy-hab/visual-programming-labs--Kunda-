@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://x8ki-letl-twmt.n7.xano.io/api:kunda/repair-orders/7/send-email",
+    "body": {
+      "to": "kakaha710@gmail.com"
+    }
+  },
+  "response": {
+    "success": true,
+    "to": "kakaha710@gmail.com",
+    "order_id": 7,
+    "message": "Email sent successfully"
+  },
+  "sent_at_utc": "2026-12-09T06:39:53Z",
+  "note": "Единственная тестовая отправка через встроенный Email Xano (free tier, лимит 100 писем)."
+}
