@@ -119,15 +119,47 @@
 
 ## 5. Скриншоты
 
-| Файл | Что подтверждает |
-|---|---|
-| [`01-dashboard.png`](../screenshots/01-dashboard.png) | dashboard workspace `lab8-kunda-api`, статистика реальных запросов |
-| [`02-entity-model.png`](../screenshots/02-entity-model.png) | схема таблиц и полей (режим связей) |
-| [`03-database.png`](../screenshots/03-database.png) | реальные записи `kunda_repair_orders` |
-| [`04-endpoints.png`](../screenshots/04-endpoints.png) | 7 эндпоинтов группы `Kunda` |
-| [`05-swagger.png`](../screenshots/05-swagger.png) | публичный Swagger со всеми эндпоинтами и фамилией Kunda |
-| [`06-email-endpoint.png`](../screenshots/06-email-endpoint.png) | function stack эндпоинта отправки email |
-| [`07-email-response.png`](../screenshots/07-email-response.png) | реальный ответ `200` с `success: true` |
+### 01. Dashboard workspace
+
+![Dashboard workspace lab8-kunda-api](../screenshots/01-dashboard.png)
+
+Dashboard workspace `lab8-kunda-api` со статистикой реальных запросов.
+
+### 02. Схема данных (entity model)
+
+![Схема таблиц и связей](../screenshots/02-entity-model.png)
+
+Схема таблиц и полей (режим связей).
+
+### 03. Таблица `kunda_repair_orders`
+
+![Реальные записи kunda_repair_orders](../screenshots/03-database.png)
+
+Реальные записи `kunda_repair_orders` в Database.
+
+### 04. Эндпоинты группы `Kunda`
+
+![7 эндпоинтов группы Kunda](../screenshots/04-endpoints.png)
+
+7 эндпоинтов группы `Kunda`.
+
+### 05. Публичный Swagger
+
+![Swagger UI со всеми эндпоинтами](../screenshots/05-swagger.png)
+
+Публичный Swagger со всеми эндпоинтами и фамилией Kunda.
+
+### 06. Эндпоинт отправки email
+
+![Function stack эндпоинта send-email](../screenshots/06-email-endpoint.png)
+
+Function stack эндпоинта отправки email.
+
+### 07. Реальный ответ отправки email
+
+![Ответ 200 с success: true](../screenshots/07-email-response.png)
+
+Реальный ответ `200` с `success: true`.
 
 ## 6. Ачивки
 
